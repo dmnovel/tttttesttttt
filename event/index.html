@@ -1752,7 +1752,57 @@ html[data-theme="dark"] .keyword-chip .keyword-chip-remove:hover,html[data-theme
 header{padding-right:164px!important;margin-top:14px!important}
 header h1.title>img{width:110px!important;max-width:100%;margin-left:0!important;margin-right:auto!important}
 }
-</style><style id="card-special-type-fix">.event-badge.type.special-type{display:inline-flex!important;white-space:nowrap;min-width:0!important}</style><style id="special-type-colors">html:not([data-theme="colorblind"]) .event-badge.type.special-type.type-new{background:#F8D9E5!important;border-color:#E8B7CB!important;color:#A13D65!important}html:not([data-theme="colorblind"]) .event-badge.type.special-type.type-free{background:#DCEEDB!important;border-color:#B9D9B7!important;color:#397344!important}</style></head><body><script id="event-tab-restore-prep-script">
+</style><style id="card-special-type-fix">.event-badge.type.special-type{display:inline-flex!important;white-space:nowrap;min-width:0!important}</style><style id="special-type-colors">html:not([data-theme="colorblind"]) .event-badge.type.special-type.type-new{background:#F8D9E5!important;border-color:#E8B7CB!important;color:#A13D65!important}html:not([data-theme="colorblind"]) .event-badge.type.special-type.type-free{background:#DCEEDB!important;border-color:#B9D9B7!important;color:#397344!important}</style><style id="badge-text-smaller-fix">
+
+/* 202612 badge text smaller: apply to both PC and mobile */
+.book-history-inline{
+  gap:4px !important;
+  flex-wrap:nowrap !important;
+}
+.card-middle{
+  min-width:0 !important;
+  max-width:100% !important;
+  overflow:hidden !important;
+}
+.history-pill{
+  min-height:26px !important;
+  height:26px !important;
+  padding:0 7px !important;
+  font-size:11px !important;
+  line-height:1 !important;
+  letter-spacing:-.04em !important;
+  white-space:nowrap !important;
+  flex:0 0 auto !important;
+}
+.history-pill.current-event{
+  font-size:10px !important;
+  padding:0 6px !important;
+}
+.history-pill.current-event .current-event-text{
+  max-width:none !important;
+}
+@media(max-width:980px){
+  body.view-card .card.with-cover .book-history-inline,
+  body.view-list .book-history-inline{
+    gap:4px !important;
+    flex-wrap:nowrap !important;
+  }
+  body.view-card .card.with-cover .history-pill,
+  body.view-list .history-pill{
+    min-height:25px !important;
+    height:25px !important;
+    padding:0 6px !important;
+    font-size:10px !important;
+  }
+  body.view-card .card.with-cover .history-pill.current-event,
+  body.view-list .history-pill.current-event{
+    font-size:9px !important;
+    padding:0 5px !important;
+  }
+}
+
+</style>
+</head><body><script id="event-tab-restore-prep-script">
 (function(){
   try{
     const tab=sessionStorage.getItem('dm_event_active_tab');
